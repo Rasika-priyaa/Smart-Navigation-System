@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+torch
+opencv-python
+numpy
+ultralytics
+streamlit
+requests
+scipy
+charset-normalizer
